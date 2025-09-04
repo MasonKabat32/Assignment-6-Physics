@@ -1,0 +1,95 @@
+# Blender MTL File: 'Blender Model.blend'
+# Material Count: 8
+
+newmtl Axel
+Ns 250.000000
+Ka 0.750000 0.750000 0.750000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump Textures/Axels_Normal.png
+map_Kd Textures/Axels_Diffuse.png
+map_Ns Textures/Axels_Roughness.png
+
+newmtl Cable
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump -bm 10.000000 Textures/Cables_Normal.png
+
+newmtl Glass.001
+Ns 359.999993
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+
+newmtl Main_Body
+Ns 250.000000
+Ka 0.750000 0.750000 0.750000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump Textures/Main_Body_Normal.png
+map_Kd Textures/Main_Body_Diffuse.png
+map_Ns Textures/Main_Body_Roughness.png
+
+newmtl Main_engine
+Ns 250.000000
+Ka 0.700000 0.700000 0.700000
+Kd 0.800000 0.800000 0.800000
+Ks 0.603636 0.603636 0.603636
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump Textures/Main_Engine_Normal.png
+map_Kd Textures/Main_Engine_Diffuse.png
+map_Ns Textures/Main_Engine_Roughness.png
+
+newmtl Material.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Material.004
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.097879 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 315.999969 30.929761 0.000000
+Ni 1.450000
+d 0.027523
+illum 9
+
+newmtl Small_Engine
+Ns 250.000000
+Ka 0.700000 0.700000 0.700000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump Textures/Small_Engine_Normal.png
+map_Kd Textures/Small_Engine_Diffuse.png
+map_Ns Textures/Small_Engine_Roughness.png
